@@ -1,0 +1,24 @@
+# Build artifacts & compiled binaries (published via GitHub Releases)
+/bin/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# Runtime logs, harvested Exchange logs & exported reports (root-level only so src/Logs/ is tracked!)
+/logs/
+/exports/
+/collected/
+*.log
+
+# Local environment / unrelated files
+/index.php
+
+# IDE & OS metadata
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.user
+*.suo
